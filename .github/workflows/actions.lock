@@ -6,11 +6,13 @@ workflows:
     '.github/workflows/ci.yml':
         - 'actions/checkout@v4.4.0'
         - 'actions/setup-node@v4.4.0'
-        - 'github/gh-actions-lock@verify/v0.5.1'
     '.github/workflows/release-linter.yml':
         - 'block/ospo@main'
     '.github/workflows/release.yml':
         - 'block/ospo@main'
+    '.github/workflows/verify-actions-lock.yml':
+        - 'actions/checkout@v4.4.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
 dependencies:
     'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1':
         ref: 'v7.0.1'
